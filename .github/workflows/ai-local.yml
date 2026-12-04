@@ -7,7 +7,7 @@ on:
       prompt:
         description: "Prompt to send to the model"
         required: true
-        default: "What did I get for my birthday last year?"
+        default: "Who wrote the first Shadowrun novel?"
       model:
         description: "Ollama model (small ones only, runner is CPU-only)"
         required: true
